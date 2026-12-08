@@ -8,7 +8,7 @@
     <!-- Per-page title, description, canonical, Open Graph and Twitter tags are
          managed by react-helmet-async (see src/components/Seo.tsx). The title
          below is only a fallback for routes that render no Seo component. -->
-    <title>Diyama Solutions | Business Systems, Automation and Software in Zambia</title>
+    <title>Diyama Solutions Ltd | Business Systems and Software in Zambia</title>
     <meta name="author" content="Diyama Solutions" />
     <meta name="twitter:site" content="@diyamasolutions" />
     <meta property="og:locale" content="en_US" />
@@ -25,6 +25,9 @@
           "@type": "Organization",
           "@id": "https://diyama.online/#organization",
           "name": "Diyama Solutions",
+          "legalName": "Diyama Solutions Ltd",
+          "alternateName": ["Diyama", "Diyama Solutions Ltd"],
+          "identifier": { "@type": "PropertyValue", "propertyID": "PACRA registration number", "value": "120230049038" },
           "url": "https://diyama.online/",
           "logo": "https://diyama.online/logo.jpg",
           "image": "https://diyama.online/logo.jpg",
@@ -33,12 +36,21 @@
           "email": "getitdonerapid@gmail.com",
           "telephone": "+260966138238",
           "foundingLocation": { "@type": "Place", "name": "Lusaka, Zambia" },
+          "contactPoint": {
+            "@type": "ContactPoint",
+            "contactType": "customer service",
+            "telephone": "+260966138238",
+            "email": "getitdonerapid@gmail.com",
+            "areaServed": "ZM",
+            "availableLanguage": "English"
+          },
           "areaServed": [
+            { "@type": "City", "name": "Lusaka" },
+            { "@type": "City", "name": "Livingstone" },
             { "@type": "Country", "name": "Zambia" },
             { "@type": "Continent", "name": "Africa" }
           ],
           "sameAs": [
-            "https://www.facebook.com/feyscreations/",
             "https://x.com/diyamasolutions"
           ]
         },
@@ -46,6 +58,8 @@
           "@type": "ProfessionalService",
           "@id": "https://diyama.online/#business",
           "name": "Diyama Solutions",
+          "legalName": "Diyama Solutions Ltd",
+          "parentOrganization": { "@id": "https://diyama.online/#organization" },
           "image": "https://diyama.online/logo.jpg",
           "url": "https://diyama.online/",
           "email": "getitdonerapid@gmail.com",
@@ -56,7 +70,11 @@
             "addressLocality": "Lusaka",
             "addressCountry": "ZM"
           },
-          "areaServed": { "@type": "Continent", "name": "Africa" },
+          "areaServed": [
+            { "@type": "City", "name": "Lusaka" },
+            { "@type": "City", "name": "Livingstone" },
+            { "@type": "Country", "name": "Zambia" }
+          ],
           "knowsAbout": [
             "Business Systems", "Workflow Automation", "Custom Software",
             "Digital Marketing", "Social Media Management", "Growth Strategy", "Branding",
@@ -88,7 +106,7 @@
       ]
     }
     </script>
-    <script type="module" crossorigin src="/assets/index-BRPndskH.js"></script>
+    <script type="module" crossorigin src="/assets/index-xcbfuIhP.js"></script>
     <link rel="stylesheet" crossorigin href="/assets/index-CDDHrocG.css">
   </head>
 

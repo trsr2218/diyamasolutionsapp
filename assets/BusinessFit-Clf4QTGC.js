@@ -1,4 +1,4 @@
-import{c as v,r as d,j as e,P as k,m as i,D as E,q as S,k as C,L as H,A as W,S as q,p as $,v as D,x as G}from"./index-BRPndskH.js";import{W as O}from"./WhatsAppFallback-gR3vt07a.js";import{S as z,a as T}from"./supabaseEnv-2un-2RAE.js";/**
+import{c as v,r as d,j as e,P as k,m as i,D as E,q as S,k as C,L as H,A as W,S as q,p as $,v as D,x as G}from"./index-xcbfuIhP.js";import{W as O}from"./WhatsAppFallback-B8OMM6MV.js";import{S as z,a as T}from"./supabaseEnv-2un-2RAE.js";/**
  * @license lucide-react v0.462.0 - ISC
  *
  * This source code is licensed under the ISC license.

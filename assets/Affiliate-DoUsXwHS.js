@@ -1,4 +1,4 @@
-import{c as p,r as n,j as e,P as f,S as g,p as y,m as i,o as b,x as j}from"./index-BRPndskH.js";import{c as v}from"./backdrop-b-BA3JTLUr.js";import{C as w,L as N,s as S}from"./client-BGTk82HJ.js";import{W as C}from"./WhatsAppFallback-gR3vt07a.js";import{U as P}from"./users-B4-_26ZC.js";import"./supabaseEnv-2un-2RAE.js";/**
+import{c as p,r as n,j as e,P as f,S as g,p as y,m as i,o as b,x as j}from"./index-xcbfuIhP.js";import{c as v}from"./backdrop-b-BA3JTLUr.js";import{C as w,L as N,s as S}from"./client-sxTm-uPg.js";import{W as C}from"./WhatsAppFallback-B8OMM6MV.js";import{U as P}from"./users-8ZQM7KsD.js";import"./supabaseEnv-2un-2RAE.js";/**
  * @license lucide-react v0.462.0 - ISC
  *
  * This source code is licensed under the ISC license.
