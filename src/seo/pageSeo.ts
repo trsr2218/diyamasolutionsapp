@@ -11,9 +11,9 @@ export interface PageSeoEntry {
 
 export const pageSeo: Record<string, PageSeoEntry> = {
   "/": {
-    title: "Business Systems, Automation and Software in Zambia | Diyama Solutions",
+    title: "Diyama Solutions Ltd | Business Systems and Software in Zambia",
     description:
-      "Diyama Solutions builds and runs business systems, automation and software in Zambia: bookings, quotes, invoices, customer replies and daily posting.",
+      "Diyama Solutions Ltd, Lusaka and Livingstone, Zambia, builds and runs business systems, automation and software: bookings, quotes, invoices, replies and daily posting.",
   },
   "/build": {
     title: "Design Your Own Website and Order It | Diyama Solutions",
@@ -77,7 +77,7 @@ export const pageSeo: Record<string, PageSeoEntry> = {
   "/contact": {
     title: "Contact Us | Diyama Solutions",
     description:
-      "Get in touch with Diyama Solutions in Lusaka, Zambia. Reach us by WhatsApp, email, or the contact form to talk about growing your business.",
+      "Contact Diyama Solutions Ltd in Lusaka and Livingstone, Zambia. Call or WhatsApp +260 96 613 8238, email getitdonerapid@gmail.com or use the contact form.",
   },
   "/privacy": {
     title: "Privacy Policy | Diyama Solutions",
