@@ -31,6 +31,7 @@ export const Contact = page(() => import("./Contact"));
 export const Privacy = page(() => import("./Privacy"));
 export const Terms = page(() => import("./Terms"));
 export const SiteBuilder = page(() => import("./SiteBuilder"));
+export const Landing = page(() => import("./Landing"));
 
 const byPath: Record<string, { preload: Loader }> = {
   "/services": Services,
@@ -48,6 +49,13 @@ const byPath: Record<string, { preload: Loader }> = {
   "/privacy": Privacy,
   "/terms": Terms,
   "/build": SiteBuilder,
+  "/website-design-zambia": Landing,
+  "/web-app-development-zambia": Landing,
+  "/digital-marketing-zambia": Landing,
+  "/graphic-design-zambia": Landing,
+  "/web-design-lusaka": Landing,
+  "/lodge-booking-website-livingstone": Landing,
+  "/how-much-is-a-website-in-zambia": Landing,
 };
 
 export function preloadForPath(pathname: string): Promise<unknown> {

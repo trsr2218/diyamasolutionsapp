@@ -22,6 +22,18 @@ const footerLinks = [
     ],
   },
   {
+    title: "In Zambia",
+    links: [
+      { label: "Website design", path: "/website-design-zambia" },
+      { label: "Web apps and booking", path: "/web-app-development-zambia" },
+      { label: "Digital marketing", path: "/digital-marketing-zambia" },
+      { label: "Graphic design and logos", path: "/graphic-design-zambia" },
+      { label: "Web design Lusaka", path: "/web-design-lusaka" },
+      { label: "Lodge websites Livingstone", path: "/lodge-booking-website-livingstone" },
+      { label: "What a website costs", path: "/how-much-is-a-website-in-zambia" },
+    ],
+  },
+  {
     title: "Company",
     links: [
       { label: "About", path: "/about" },
@@ -97,7 +109,7 @@ const Footer = () => {
         </div>
 
         {/* columns */}
-        <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-[1.4fr_1fr_1fr_1fr_0.8fr] gap-8 lg:gap-10 pt-12">
+        <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-[1.3fr_1fr_1.1fr_1fr_1fr_0.8fr] gap-8 lg:gap-10 pt-12">
           <div className="col-span-2 md:col-span-4 lg:col-span-1">
             <p className="text-sm text-white/65 leading-relaxed max-w-xs">
               Business systems, automation and software, built and run in Zambia. Every price in the

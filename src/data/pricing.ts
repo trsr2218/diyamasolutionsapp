@@ -1,7 +1,7 @@
 /* GENERATED FILE. Do not edit by hand.
    Written by scripts/build-pricing.mjs from Growth Plan/CARE-PLANS-OFFER.md, which is
    the company's only price list. Edit the price there, run the script, commit the diff.
-   Generated 2026-11-11. */
+   Generated 2026-12-10. */
 
 export type PriceCard = {
   id: string;
@@ -117,7 +117,7 @@ export const priceCards: PriceCard[] = [
 export const priceNote =
   "Every figure here is a starting price in Zambian Kwacha. What you pay depends on the size of the job and you get it in writing before any work begins. A build is paid half to start and half when it goes live and nothing appears on the invoice that was not on the quote.";
 
-export const priceUpdated = "2026-11-11";
+export const priceUpdated = "2026-12-10";
 
 /* Named figures for pages that mention one offer by name, so no page types a price. */
 export const systemPrices = {
@@ -126,6 +126,21 @@ export const systemPrices = {
   frontDeskSetup: "K2,750",
   frontDeskMonthly: "K1,100",
   automationSprint: "K5,500",
+};
+
+/* Named figures for the search landing pages, social plans per month. */
+export const servicePrices = {
+  socialOne: "K825",
+  socialTwo: "K1,650",
+  socialDaily: "K2,420",
+  socialTikTok: "K3,520",
+  replyAddon: "K660",
+  googleProfile: "K1,100",
+  reviewEngine: "K1,320",
+  logoKit: "K1,650",
+  fullBrandKit: "K2,750",
+  singleGraphic: "K275",
+  graphicsPack4: "K1,100",
 };
 
 /* The website builds as numbers, for the site builder's estimate. Rush delivery is

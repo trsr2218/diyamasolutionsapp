@@ -33,6 +33,7 @@ const articleIds = [...read("src/data/articles.ts").matchAll(/^\s{4}id:\s*"([^"]
 const routes = [
   "/", "/services", "/pricing", "/apps", "/clients", "/partners", "/ai", "/business-fit",
   "/consultations", "/learn", "/affiliate", "/about", "/contact", "/privacy", "/terms", "/build",
+  "/website-design-zambia", "/web-app-development-zambia", "/digital-marketing-zambia", "/graphic-design-zambia", "/web-design-lusaka", "/lodge-booking-website-livingstone", "/how-much-is-a-website-in-zambia",
   ...articleIds.map((id) => `/learn/${id}`),
 ];
 

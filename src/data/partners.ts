@@ -26,9 +26,9 @@ export const partners: Partner[] = [
     category: "Food & Beverage",
     description:
       "Quality food products from Zambia. Diyama runs Fenalt Foods' digital marketing and manages their online presence, helping their products reach more customers every day.",
-    url: "https://fenaltfoods.diyama.online",
+    url: "https://fenaltfoods.online",
     image: fenaltShot,
-    domain: "fenaltfoods.diyama.online",
+    domain: "fenaltfoods.online",
     since: "2021",
     tags: ["Food", "Digital Marketing", "Social Media"],
   },

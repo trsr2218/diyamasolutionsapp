@@ -11,7 +11,7 @@ import Index from "./pages/Index";
 import NotFound from "./pages/NotFound";
 import {
   Services, Pricing, Clients, Apps, Partners, DiyamaAI, BusinessFit, Consultations,
-  Learn, Article, Affiliate, About, Contact, Privacy, Terms, SiteBuilder
+  Learn, Article, Affiliate, About, Contact, Privacy, Terms, SiteBuilder, Landing
 } from "./pages/lazyPages";
 
 const queryClient = new QueryClient();
@@ -45,6 +45,13 @@ const AnimatedRoutes = () => {
         <Route path="/privacy" element={lazyPage(Privacy)} />
         <Route path="/terms" element={lazyPage(Terms)} />
         <Route path="/build" element={lazyPage(SiteBuilder)} />
+        <Route path="/website-design-zambia" element={lazyPage(Landing)} />
+        <Route path="/web-app-development-zambia" element={lazyPage(Landing)} />
+        <Route path="/digital-marketing-zambia" element={lazyPage(Landing)} />
+        <Route path="/graphic-design-zambia" element={lazyPage(Landing)} />
+        <Route path="/web-design-lusaka" element={lazyPage(Landing)} />
+        <Route path="/lodge-booking-website-livingstone" element={lazyPage(Landing)} />
+        <Route path="/how-much-is-a-website-in-zambia" element={lazyPage(Landing)} />
         <Route path="*" element={<NotFound />} />
       </Routes>
     </AnimatePresence>

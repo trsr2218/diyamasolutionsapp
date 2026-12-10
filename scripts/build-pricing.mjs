@@ -139,6 +139,22 @@ const PARTNER_PAGE_MONTHLY = lowest('3c. Hosted on Diyama, from the site builder
 
 const AUTOMATION_SPRINT = lowest('3b. Systems and automation', { expect: 5500, pattern: /Automation Sprint\*\*[^|]*\|[^|]*\| \*\*K([\d,]+)\*\*/ });
 
+/* Named service figures for the search landing pages (10 December 2026), so those
+   pages quote the price list and never a hand-typed number. */
+const SOC = '1. Social media management, monthly';
+const socialPlan = (name, expect) => lowest(SOC, { expect, pattern: new RegExp('\\*\\*' + name + '\\*\\*[^\\n]*\\| \\*\\*K([\\d,]+)/month\\*\\*') });
+const SOCIAL_ONE = socialPlan('One Platform', 825);
+const SOCIAL_TWO = socialPlan('Two Platform', 1650);
+const SOCIAL_DAILY = socialPlan('Daily', 2420);
+const SOCIAL_TIKTOK = socialPlan('Daily \\+ TikTok', 3520);
+const REPLY_ADDON = lowest(SOC, { expect: 660, pattern: /Reply and inbox handling[^|]*\| K([\d,]+)\/month/ });
+const GBP_SETUP = lowest('6. Getting found and reviews', { expect: 1100, pattern: /Google Business Profile set up properly, one location \| K([\d,]+)/ });
+const REVIEW_ENGINE = lowest('6. Getting found and reviews', { expect: 1320, pattern: /Review engine[^|]*\| K([\d,]+)/ });
+const LOGO_KIT = lowest('7. Design and brand', { expect: 1650, pattern: /Logo and basic brand kit[^|]*\| K([\d,]+)/ });
+const FULL_BRAND_KIT = lowest('7. Design and brand', { expect: 2750, pattern: /Full brand kit[^|]*\| K([\d,]+)/ });
+const SINGLE_GRAPHIC = lowest('7. Design and brand', { expect: 275, pattern: /Single poster, flyer or social graphic \| K([\d,]+)/ });
+const GRAPHICS_PACK_4 = lowest('7. Design and brand', { expect: 1100, pattern: /Graphics pack, 4 designed graphics\*\* \| \*\*K([\d,]+)/ });
+
 const CARDS = [
   {
     id: 'systems', title: 'Business systems and automation',
@@ -225,6 +241,21 @@ export const systemPrices = {
   frontDeskSetup: "${fmt(FRONT_DESK_SETUP)}",
   frontDeskMonthly: "${fmt(FRONT_DESK_MONTHLY)}",
   automationSprint: "${fmt(AUTOMATION_SPRINT)}",
+};
+
+/* Named figures for the search landing pages, social plans per month. */
+export const servicePrices = {
+  socialOne: "${fmt(SOCIAL_ONE)}",
+  socialTwo: "${fmt(SOCIAL_TWO)}",
+  socialDaily: "${fmt(SOCIAL_DAILY)}",
+  socialTikTok: "${fmt(SOCIAL_TIKTOK)}",
+  replyAddon: "${fmt(REPLY_ADDON)}",
+  googleProfile: "${fmt(GBP_SETUP)}",
+  reviewEngine: "${fmt(REVIEW_ENGINE)}",
+  logoKit: "${fmt(LOGO_KIT)}",
+  fullBrandKit: "${fmt(FULL_BRAND_KIT)}",
+  singleGraphic: "${fmt(SINGLE_GRAPHIC)}",
+  graphicsPack4: "${fmt(GRAPHICS_PACK_4)}",
 };
 
 /* The website builds as numbers, for the site builder's estimate. Rush delivery is

@@ -16,7 +16,7 @@
     }
   ],
   "rewrites": [
-    { "source": "/:page(services|pricing|clients|apps|partners|ai|business-fit|consultations|learn|affiliate|about|contact|privacy|terms|build)", "destination": "/index.html" },
+    { "source": "/:page(services|pricing|clients|apps|partners|ai|business-fit|consultations|learn|affiliate|about|contact|privacy|terms|build|website-design-zambia|web-app-development-zambia|digital-marketing-zambia|graphic-design-zambia|web-design-lusaka|lodge-booking-website-livingstone|how-much-is-a-website-in-zambia)", "destination": "/index.html" },
     { "source": "/learn/:slug([^/]+)", "destination": "/index.html" }
   ]
 }
