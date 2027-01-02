@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Diyama School">
+<title>Diyama Closer School</title>
+<style>
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#f5f2ea;color:#10161f;font:17px/1.55 -apple-system,"Segoe UI",Roboto,Arial,sans-serif;padding-bottom:84px}
+button,input,textarea{font:inherit;color:inherit}
+button{cursor:pointer;-webkit-appearance:none;border:0;border-radius:10px}
+:focus{outline:3px solid #e8a838;outline-offset:2px}
+.w{max-width:620px;margin:0 auto;padding:0 20px}
+.top{background:#0b2a2a;color:#fff;padding:26px 0 30px}
+.top small{color:#e8a838;font-weight:700;font-size:15px}
+h1{font-size:34px;line-height:1.1;margin:8px 0 10px;letter-spacing:-.5px}h2{font-size:25px;line-height:1.2;margin:26px 0 10px}h3{font-size:18px;margin:26px 0 8px}
+p{margin:0 0 14px}.top p{color:#d5e0de;margin:0}
+.bar{height:10px;background:#1d4444;border-radius:5px;margin-top:18px;overflow:hidden}.bar i{display:block;height:10px;background:#e8a838;border-radius:5px}
+.row{display:block;width:100%;text-align:left;background:none;border-radius:0;border-bottom:1px solid #d9d3c3;padding:16px 0;position:relative;padding-left:54px;min-height:70px}
+.row b{display:block;font-size:18px;line-height:1.3}.row span{color:#5a6069;font-size:15px}
+.n{position:absolute;left:0;top:17px;width:38px;height:38px;line-height:38px;text-align:center;border-radius:19px;background:#e4decd;font-weight:700}
+.ok .n{background:#1f6b57;color:#fff}.now .n{background:#e8a838}
+.key{background:#0b2a2a;color:#fff;border-radius:12px;padding:16px 18px;font-weight:600;margin:20px 0}
+textarea,input[type=text]{width:100%;border:1px solid #8d8a80;border-radius:10px;background:#fff;padding:12px;font-size:17px}
+label{display:block;font-weight:600;margin-bottom:6px}
+.go{display:block;width:100%;background:#e8a838;color:#10161f;font-weight:700;padding:15px;margin:16px 0;text-align:center;text-decoration:none;border-radius:10px;font-size:17px}
+.alt{background:#0b2a2a;color:#fff}.back{background:none;padding:12px 0;color:#1f6b57;font-weight:700}
+.o{display:block;width:100%;text-align:left;background:#fff;border:1px solid #b9b3a3;padding:13px 14px;margin:0 0 8px}
+.o.y{background:#dff0e6;border-color:#1f6b57}.o.x{background:#fbe3dc;border-color:#b3452c}
+.say{font-weight:700;margin:4px 0 16px}
+.tabs{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid #d9d3c3;z-index:5}
+.tabs div{max-width:620px;margin:0 auto;display:-webkit-box;display:-webkit-flex;display:flex}
+.tabs button{-webkit-flex:1;flex:1;background:none;padding:18px 4px;border-radius:0;font-weight:700;color:#5a6069;border-top:3px solid transparent}.tabs .on{color:#0b2a2a;border-top-color:#e8a838}
+.m{border-radius:14px;padding:12px 15px;margin:0 0 10px;max-width:88%;white-space:pre-wrap;word-wrap:break-word}.me{background:#0b2a2a;color:#fff;margin-left:12%}.ai{background:#fff;border:1px solid #d9d3c3}
+.pick{background:#fff;border:1px solid #b9b3a3;padding:12px 14px;margin:0 8px 8px 0;font-weight:600}.pick.on{background:#0b2a2a;color:#fff}
+.note{font-size:15px;color:#5a6069}
+</style></head><body>
+<div id="app"><div class="w"><h1>Diyama Closer School</h1><p>Loading. If this stays, turn on JavaScript in Settings, Safari.</p></div></div>
+<div class="tabs" id="tabs"><div><button id="t1">Lessons</button><button id="t2">Practise</button><button id="t3">My record</button></div></div>
+<script>
+/* Lessons. No client facts, no prices, no pay figures: this page can be opened by anyone with the link. */
+var LESSONS=[
+{t:"What we do and what you do",m:5,b:[
+"Diyama Solutions builds and runs the online side of a small business: websites, Facebook and Instagram pages, Google listings and bookings. The owner stays focused on their customers.",
+"The office finds the business, has the first chat and books a meeting. Then you go. You sit with the owner, understand what they need and help them decide.",
+"You are the face they remember. People here buy from someone they have met and trust. That is your job and nobody in the office can do it for you."],
+k:"You are not selling a website. You are helping an owner get found and trusted.",
+d:"Say in one sentence what Diyama does, out loud, until it sounds like you. Write your sentence here.",
+q:[["What are you really helping an owner with?",["Getting a nice logo","Getting found and trusted by customers","Learning computers"],1],
+["Who books most of your meetings?",["The office","The client's friends","Nobody, you walk in"],0],
+["What can you do that the office cannot?",["Design posters","Write invoices","Sit with the owner in person"],2]]},
+{t:"Before you walk in",m:6,b:[
+"Every meeting comes with a short brief: who they are, what they sell, what they already told us, who decides and the one thing we want from the meeting. Read it twice.",
+"No brief, no meeting. If something is missing, ask for it. Walking in blind costs you the client and it costs Diyama its name.",
+"Open their Facebook page yourself. Find one true, good thing about their work. You will use it in the first minute.",
+"Arrive ten minutes early, phone charged, phone silent. Clean and simple. If you will be late, call before the time, never after."],
+k:"Prepare so well that they feel you already know their business.",
+d:"Pick any real business near you. Write its name type, one good thing you noticed and one question you would ask. Don't write private details.",
+q:[["You have no brief for a 10:00 meeting. What do you do?",["Go and improvise","Ask the office for it before you go","Cancel without telling anyone"],1],
+["What should you look for on their page?",["Mistakes to point out","One true, good thing about their work","Their competitors"],1],
+["You will be late. When do you call?",["Before the meeting time","When you arrive","You don't"],0]]},
+{t:"The first five minutes",m:6,b:[
+"Greet properly. Use the title they use for themselves. Say who you are: your name, from Diyama Solutions.",
+"Say the one good thing you noticed. It must be true. Then ask, don't pitch: \"How do most of your customers find you now?\"",
+"Then be quiet and listen. When they stop, ask a follow up about what they just said. One question at a time.",
+"Never open with what is wrong with their page or their business. They built it with their own hands. Point out a flaw and the door closes."],
+k:"Whoever asks the good questions leads the meeting.",
+d:"Write your own opening: greeting, who you are, one good thing and one question. Four short lines.",
+q:[["What is the best way to start?",["Say what is wrong with their page","Give the price","Say one true good thing, then ask a question"],2],
+["They finish answering. What next?",["Ask a follow up about what they said","Start your presentation","Check your phone"],0],
+["How many questions at once?",["Three","One","As many as you can"],1]]},
+{t:"Find out what they really need",m:7,b:[
+"Five things to learn before anyone talks about buying. What are they hoping for? How do customers order now? What would make this worth it? Who else decides? When do they need it?",
+"Spread them through the talk. It is a conversation, not a form.",
+"Write their words down exactly. \"I lose orders at night\" is worth more than \"needs a website\". We build the offer around their own words.",
+"If someone else decides, ask kindly: \"Would it help if the three of us sat together?\" Then set that day."],
+k:"No clear need, no offer. Keep asking.",
+d:"Write the five questions in your own words, the way you would say them to an older business owner.",
+q:[["Why write down their exact words?",["To look busy","So the offer fits what they said","For the police"],1],
+["\"I must ask my wife, we own it together.\" Best answer?",["Push for a yes today","Ask for a day when you can all sit together","Leave"],1],
+["They have not told you what they need. Do you make an offer?",["Yes, quickly","No, keep asking"],1]]},
+{t:"Show, don't push",m:5,b:[
+"When we have a sample or a real example, show it on your phone. Put the phone in their hand. Let them scroll. Stay quiet.",
+"Ask: \"What would you change?\" When they start changing things, they have started owning it.",
+"Explain what it does for them, in plain words. How we build it is not the point. If they ask what runs it, say our team handles that side and you can get them an exact answer. Never make something up.",
+"Never say a sample is a real client. Never promise a result like \"you will double your sales\". We say what we do and we show the work.",
+"If anyone asks whether Diyama uses AI, say yes. We do. A person, Ernest, approves the work."],
+k:"Show one thing, then let them talk.",
+d:"Explain a website to somebody at home in three sentences with no technical words. Write the three sentences.",
+q:[["You show a sample. What next?",["Explain every button","Stay quiet and let them look","Ask for payment"],1],
+["Can you promise they will double their sales?",["Yes, it helps close","No, never"],1],
+["They ask if Diyama uses AI.",["Say no","Change the subject","Say yes, honestly"],2]]},
+{t:"Money and the lines you never cross",m:6,b:[
+"Prices come from one list and only Ernest agrees a price. If they ask, give the list price for the thing that fits them, once, calmly. Then stop talking.",
+"If it is too much, ask: \"Which part matters most to you?\" We can make the job smaller. We don't make the price smaller.",
+"You never take money from a client. Not cash, not mobile money, not to hold for a minute. Every kwacha goes straight to Diyama.",
+"You never sign for Diyama. You never promise a date, a feature or a refund. Say: \"I will get you the exact date in writing today.\" Then do it."],
+k:"Clean hands build a big name. One shortcut can end it.",
+d:"A client pushes K500 cash into your hand and says \"give it to your boss\". Write exactly what you say back.",
+q:[["They say it is too expensive. First move?",["Give a discount","Ask which part matters most","Walk out"],1],
+["A client wants to pay you in cash.",["Take it and pass it on","Refuse kindly, they pay Diyama directly"],1],
+["They ask \"Will it be ready by Friday?\" and you don't know.",["Say yes","Say you will confirm the date in writing today"],1]]},
+{t:"Sealing the deal",m:6,b:[
+"Closing is not a trick. Say their need back in their own words, name the one thing that fits, then ask for the next step.",
+"Like this: \"You said you lose orders at night. This page takes them while you sleep. Shall I ask the office to send the agreement today?\" Then stay quiet. Let them answer.",
+"Only a real next step counts: a day, an agreement to read, a second meeting. \"Nice, we will talk\" is not a next step.",
+"If they say they will think about it: \"No problem. Which day suits you?\" Then wait for that day.",
+"If they say no, it is no. \"Thank you for your time, all the best.\" No pushing, no second try. People remember respect and they send others to you."],
+k:"Ask clearly. Then be quiet.",
+d:"Write your closing line for a salon owner who said: \"People ask for my prices the whole day and I can't answer everyone.\"",
+q:[["Which one is a real next step?",["\"Nice work, we will talk\"","\"Come back on Tuesday at 10\"","A thumbs up"],1],
+["They say a clear no.",["Try again tomorrow","Thank them and stop for good","Lower the price"],1],
+["You asked for the next step. Now what?",["Keep explaining","Stay quiet"],1]]},
+{t:"After the meeting and growing here",m:5,b:[
+"The same day, send the office five lines: who you met, what they said they need, who decides, what you promised and the next day. Same day, every time. That is how we keep our word.",
+"Tell the truth about bad meetings too. A lost deal with an honest reason teaches the whole company.",
+"Keep your own score: meetings held, next steps agreed, clients who paid, clients still with us three months later. That last one matters most.",
+"Big trust here is earned in small, recorded steps. If you want to grow with this company, your numbers and your clean record will speak for you."],
+k:"Reliable beats talented. Be both.",
+d:"Write five lines reporting a pretend meeting with a restaurant owner who liked the idea but must ask a partner.",
+q:[["When do you report a meeting?",["Same day","End of the week","Only if it went well"],0],
+["Which number matters most?",["Chats started","Clients still with us after three months","Business cards given"],1],
+["A meeting went badly.",["Keep quiet","Report it honestly with the reason"],1]]}
+];
+
+</script>
+<script>
+var URLX="https://nszrjgmicfywprjrgcoq.supabase.co",KEYX="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im5zenJqZ21pY2Z5d3ByanJnY29xIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODQxMTc1NTgsImV4cCI6MjA5OTY5MzU1OH0.XzpJeOk4By9sCsaJkEaRtFqSygAVJjAHuEkPKNJFSmY",OFFICE="+260966138238";
+var S={name:"",done:{},work:{},chat:[],mode:0};
+try{var z=JSON.parse(localStorage.getItem("dcs")||"null");if(z&&z.done){S=z}}catch(e){}
+function save(){try{localStorage.setItem("dcs",JSON.stringify(S))}catch(e){}}
+function el(i){return document.getElementById(i)}
+function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;")}
+function count(){var n=0,i;for(i=0;i<LESSONS.length;i++){if(S.done[i]){n++}}return n}
+function tab(n){var i;for(i=1;i<4;i++){el("t"+i).className=i===n?"on":"";el("t"+i).setAttribute("aria-current",i===n?"page":"false")}window.scrollTo(0,0)}
+function draw(h){el("app").innerHTML=h}
+function home(){tab(1);var n=count(),i,h,first=-1,T=LESSONS.length;
+ for(i=0;i<T;i++){if(!S.done[i]){first=i;break}}
+ h='<div class="top"><div class="w"><small>Diyama Closer School</small><h1>'+(S.name?'Hey '+esc(S.name)+'.':'Learn to seal the deal.')+'</h1><p>'+(n===T?'All '+T+' lessons passed. Send your record to the office.':n+' of '+T+' lessons passed. Go at your own pace.')+'</p><div class="bar"><i style="width:'+Math.round(n/T*100)+'%"></i></div></div></div><div class="w">';
+ if(!S.name){h+='<h3>First, what should we call you?</h3><label for="nm">Your name</label><input type="text" id="nm" autocomplete="nickname" maxlength="30"><button class="go" id="nmb">Start</button><p class="note">It stays on this phone.</p>'}
+ for(i=0;i<T;i++){h+='<button class="row '+(S.done[i]?'ok':(i===first?'now':''))+'" data-l="'+i+'"><i class="n" style="font-style:normal">'+(S.done[i]?'&#10003;':i+1)+'</i><b>'+esc(LESSONS[i].t)+'</b><span>'+(S.done[i]?'Passed':'About '+LESSONS[i].m+' minutes')+'</span></button>'}
+ draw(h+'</div>');
+ if(el("nmb")){el("nmb").onclick=function(){var v=el("nm").value.replace(/^\s+|\s+$/g,"");if(v){S.name=v;save();home()}else{el("nm").focus()}}}
+ var r=document.querySelectorAll(".row");for(i=0;i<r.length;i++){r[i].onclick=function(){lesson(+this.getAttribute("data-l"))}}
+}
+function lesson(i){tab(1);var L=LESSONS[i],h,j,k,a={};
+ h='<div class="w"><button class="back" id="bk">&#8592; All lessons</button><h1>'+esc(L.t)+'</h1>';
+ for(j=0;j<L.b.length;j++){h+='<p>'+esc(L.b[j])+'</p>'}
+ h+='<div class="key">'+esc(L.k)+'</div><h3>Your turn</h3><label for="wk">'+esc(L.d)+'</label><textarea id="wk" rows="5">'+esc(S.work[i]||"")+'</textarea><button class="go alt" id="ask">Ask the coach what it thinks</button><h2>Quick check</h2>';
+ for(j=0;j<L.q.length;j++){h+='<div role="group" aria-labelledby="q'+j+'"><p class="say" id="q'+j+'">'+esc(L.q[j][0])+'</p>';for(k=0;k<L.q[j][1].length;k++){h+='<button class="o" data-q="'+j+'" data-k="'+k+'">'+esc(L.q[j][1][k])+'</button>'}h+='</div>'}
+ h+='<p class="say" id="res" role="status" aria-live="polite"></p><button class="go" id="fin">Finish lesson</button></div>';draw(h);
+ el("bk").onclick=home;el("wk").oninput=function(){S.work[i]=this.value;save()};
+ el("ask").onclick=function(){var v=el("wk").value;if(v.length<5){el("wk").focus();return}S.mode=1;S.chat=[];save();chat("Lesson: "+L.t+". The task was: "+L.d+" My answer: "+v)};
+ var o=document.querySelectorAll(".o");for(j=0;j<o.length;j++){o[j].onclick=function(){var q=+this.getAttribute("data-q"),c=+this.getAttribute("data-k"),g=this.parentNode.querySelectorAll(".o"),m,good=c===L.q[q][2];
+  for(m=0;m<g.length;m++){g[m].className="o"}this.className="o "+(good?"y":"x");a[q]=good;el("res").innerHTML=good?"Right.":"Not that one. Try again."}}
+ el("fin").onclick=function(){var ok=0,m;for(m=0;m<L.q.length;m++){if(a[m]){ok++}}
+  if((S.work[i]||"").length<15){el("res").innerHTML="Write your answer under Your turn first.";el("wk").focus();return}
+  if(ok<L.q.length){el("res").innerHTML="Get all "+L.q.length+" right to pass. You have "+ok+".";return}
+  S.done[i]=new Date().toISOString().slice(0,10);save();if(count()===LESSONS.length){record()}else if(i+1<LESSONS.length){lesson(i+1)}else{home()}}
+}
+var MODES=[["Practise a meeting","Let us practise. You play a Zambian small business owner I am meeting for the first time. Pick the business yourself. Be realistic: polite, busy and a little doubtful. Stay in character, answer in one to three short sentences and wait for me. When I write STOP, leave the role and tell me two things I did well, one thing to fix and a better way to say it."],
+["Ask the coach","You are my sales coach. I meet small business owners in Zambia in person for Diyama Solutions. Answer in short, plain sentences, under 120 words. Be honest and kind. Tell me one thing that is good, one thing to fix and show me a better line."]];
+var RULES=" Rules you must keep: never give me a price, a discount, a delivery date or a promise for Diyama; tell me to ask the office. Never advise pushing a person who said no, pointing out faults in their business, hiding facts or taking money from a client. If I ask, say you are an AI coach. No markdown.";
+var busy=false;
+function chat(first){tab(2);var h='<div class="w"><h1>Practise</h1><p class="note">This is an AI coach, not a person. Don\'t write a client\'s name, number or money details here.</p>',i;
+ for(i=0;i<MODES.length;i++){h+='<button class="pick'+(S.mode===i?' on':'')+'" aria-pressed="'+(S.mode===i)+'" data-m="'+i+'">'+MODES[i][0]+'</button>'}
+ h+='<div id="log" style="margin-top:14px"></div><label for="tx">'+(S.mode===0?'You are at the door. What do you say?':'Your question')+'</label><textarea id="tx" rows="3"></textarea><button class="go" id="snd">Send</button>'+(S.mode===0?'<button class="go alt" id="stp">Stop and score me</button>':'')+'<button class="back" id="clr">Start again</button></div>';draw(h);log();
+ var p=document.querySelectorAll(".pick");for(i=0;i<p.length;i++){p[i].onclick=function(){if(busy){return}S.mode=+this.getAttribute("data-m");S.chat=[];save();chat()}}
+ el("snd").onclick=function(){send(el("tx").value)};if(el("stp")){el("stp").onclick=function(){if(S.chat.length>1){send("STOP","STOP. The practice is over. Leave the role now and be my coach. Look only at what I wrote as the seller. Tell me two things I did well, one thing to fix and a better way to say it, quoting my words. If I offered a discount, a date or a promise, that is the thing to fix.")}}}
+ el("clr").onclick=function(){if(!busy){S.chat=[];save();chat()}};if(first){send(first)}}
+function log(){var h="",i;for(i=0;i<S.chat.length;i++){h+='<div class="m '+(S.chat[i].r==="u"?"me":"ai")+'">'+esc(S.chat[i].t||"Thinking...")+'</div>'}if(el("log")){el("log").innerHTML=h}}
+function parse(t){var o="",l=t.split("\n"),i,s;for(i=0;i<l.length;i++){s=l[i].replace(/^\s+|\s+$/g,"");if(s.indexOf("data: ")!==0){continue}s=s.slice(6);if(s==="[DONE]"){continue}try{s=JSON.parse(s);o+=s.choices[0].delta.content||""}catch(e){}}return o.replace(/\*\*/g,"").replace(/^#+ /gm,"")}
+function send(t,full){t=String(t).replace(/^\s+|\s+$/g,"");if(!t||busy){return}busy=true;S.chat.push({r:"u",t:t});var hist=S.chat.slice(-14),ms=[{role:"user",content:MODES[S.mode][1]+RULES},{role:"assistant",content:"Understood. I am ready."}],i;
+ for(i=0;i<hist.length;i++){ms.push({role:hist[i].r==="u"?"user":"assistant",content:hist[i].t})}
+ var a={r:"a",t:""};if(full){ms[ms.length-1].content=full}S.chat.push(a);log();if(el("tx")){el("tx").value=""}if(el("log")&&el("log").lastChild){el("log").lastChild.scrollIntoView()}
+ var x=new XMLHttpRequest(),fin=false;x.open("POST",URLX+"/functions/v1/chat");x.setRequestHeader("Content-Type","application/json");x.setRequestHeader("Authorization","Bearer "+KEYX);x.timeout=70000;
+ x.onprogress=function(){var p=parse(x.responseText);if(p){a.t=p;log()}};
+ function end(){if(fin){return}fin=true;busy=false;var p=x.status===200?parse(x.responseText):"";if(p){a.t=p}else{S.chat.pop();S.chat.pop();if(el("tx")){el("tx").value=t}}save();log();if(!p&&el("log")){el("log").innerHTML+='<p class="say" role="status">The coach did not answer. Your words are still in the box. Check your internet and press Send again.</p>'}}
+ x.onload=end;x.onerror=end;x.ontimeout=end;x.send(JSON.stringify({messages:ms}))}
+function report(){var i,s="Diyama Closer School, "+(S.name||"no name")+"\nPassed "+count()+" of "+LESSONS.length+"\n";for(i=0;i<LESSONS.length;i++){if(S.done[i]){s+="\n"+(i+1)+". "+LESSONS[i].t+" ("+S.done[i]+")\n"+(S.work[i]||"")+"\n"}}return s}
+function record(){tab(3);var n=count(),T=LESSONS.length,short="Diyama Closer School: "+(S.name||"")+" has passed "+n+" of "+T+" lessons.";
+ draw('<div class="w"><h1>'+(n===T?'You passed all '+T+'.':'My record')+'</h1><p>'+(n===T?'Next, Ernest sits with you for one practice meeting. If it goes well, you go through your agreement together before you meet any client.':n+' of '+T+' lessons passed so far.')+'</p><a class="go" href="sms:'+OFFICE+'&body='+encodeURIComponent(short)+'">Text the office my progress</a><p class="note">A normal SMS. Your network may charge for it.</p><label for="rp">Your full answers. Press and hold to copy them.</label><textarea id="rp" rows="12" readonly>'+esc(report())+'</textarea><p class="note">Your lessons and answers are saved only on this phone. What you send to the coach goes over the internet to an AI service outside Zambia so it can answer. If you clear Safari history, your record goes too, so send it first.</p></div>')}
+el("t1").onclick=home;el("t2").onclick=function(){chat()};el("t3").onclick=record;home();
+</script></body></html>
